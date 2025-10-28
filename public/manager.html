@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manager • CallPlanner PRO DEMO</title><link rel="stylesheet" href="/style.css"></head>
+<body><div class="ribbon">VERSION DÉMO</div><div class="container">
+    <div class="sidebar">
+      <div class="brand">
+        <div class="logo">CP</div>
+        <div>
+          <div class="title">CallPlanner PRO</div>
+          <div class="badge-demo">Version démo • URSSAF</div>
+        </div>
+      </div>
+      <div class="nav">
+        <a href="/index.html" class="{'active' if 'manager'=='accueil' else ''}">🏠 Accueil</a>
+        <a href="/dashboard.html" class="{'active' if 'manager'=='dashboard' else ''}">📊 Dashboard KPI</a>
+        <a href="/calendar.html" class="{'active' if 'manager'=='calendar' else ''}">🗓️ Calendrier</a>
+        <a href="/manager.html" class="{'active' if 'manager'=='manager' else ''}">🧑‍💼 Manager</a>
+        <a href="/employee.html" class="{'active' if 'manager'=='employee' else ''}">🙋‍♂️ Espace collaborateur</a>
+      </div>
+    </div>
+    <div class="main">
+<div class="grid" style="grid-template-columns: 360px 1fr">
+  <div class="card"><div class="h1">Unités</div>
+    <div class="chips"><span class="chip">Unité 1</span><span class="chip">Unité 2</span><span class="chip">Unité 3</span><span class="chip">Unité 4</span><span class="chip">Unité 5</span><span class="chip">Unité 6</span><span class="chip">Unité 7</span><span class="chip">Unité 8</span></div>
+    <div class="badge-demo" style="margin-top:12px">Démo — édition désactivée</div>
+  </div>
+  <div class="card"><div class="h1">Agents (exemple)</div>
+    <table class="table"><thead><tr><th>Prénom</th><th>Nom</th><th>Live chat</th><th>Éviter</th><th>Cap/j</th></tr></thead>
+    <tbody><tr><td>Agent</td><td>1</td><td>Oui</td><td>T5</td><td>4</td></tr>
+    <tr><td>Agent</td><td>2</td><td>Non</td><td>-</td><td>4</td></tr>
+    <tr><td>Agent</td><td>3</td><td>Oui</td><td>T1</td><td>4</td></tr></tbody></table>
+  </div>
+</div>
+<div class="card"><div class="h1">Besoins téléphoniques par plage (exemple U1)</div>
+<table class="table"><thead><tr><th>Plage</th><th>Requis TEL</th><th>Requis CHAT</th><th>Actuel</th><th>État</th></tr></thead>
+<tbody>
+<tr><td>T1</td><td>6</td><td>2</td><td>6 / 2</td><td style="color:#86efac">OK</td></tr>
+<tr><td>T2</td><td>6</td><td>2</td><td>6 / 1</td><td style="color:#fca5a5">Manque 1 CHAT</td></tr>
+<tr><td>T3</td><td>6</td><td>2</td><td>4 / 2</td><td style="color:#fca5a5">Manque 2 TEL</td></tr>
+<tr><td>T4</td><td>6</td><td>2</td><td>6 / 2</td><td style="color:#86efac">OK</td></tr>
+<tr><td>T5</td><td>6</td><td>2</td><td>6 / 2</td><td style="color:#86efac">OK</td></tr>
+</tbody></table><div class="footer">Démo : les champs ne sont pas éditables ici.</div></div>
+</div></div></body></html>

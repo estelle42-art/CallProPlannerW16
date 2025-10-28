@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace collaborateur • CallPlanner PRO DEMO</title><link rel="stylesheet" href="/style.css"></head>
+<body><div class="ribbon">VERSION DÉMO</div><div class="container">
+    <div class="sidebar">
+      <div class="brand">
+        <div class="logo">CP</div>
+        <div>
+          <div class="title">CallPlanner PRO</div>
+          <div class="badge-demo">Version démo • URSSAF</div>
+        </div>
+      </div>
+      <div class="nav">
+        <a href="/index.html" class="{'active' if 'employee'=='accueil' else ''}">🏠 Accueil</a>
+        <a href="/dashboard.html" class="{'active' if 'employee'=='dashboard' else ''}">📊 Dashboard KPI</a>
+        <a href="/calendar.html" class="{'active' if 'employee'=='calendar' else ''}">🗓️ Calendrier</a>
+        <a href="/manager.html" class="{'active' if 'employee'=='manager' else ''}">🧑‍💼 Manager</a>
+        <a href="/employee.html" class="{'active' if 'employee'=='employee' else ''}">🙋‍♂️ Espace collaborateur</a>
+      </div>
+    </div>
+    <div class="main">
+<div class="card"><div class="h1">Souhaits de plages (exemple visuel)</div>
+<div class="sub">En version réelle : l’agent choisit ses préférences, pose ses congés/formation, et voit la validation.</div></div>
+<div class="grid" style="grid-template-columns: repeat(2, 1fr)">
+  <div class="card"><div class="h1">Poser un congé</div>
+  <div class="chips"><span class="chip">Type : Congé</span><span class="chip">Du 12/11 au 15/11</span></div>
+  <button class="btn" disabled>Envoyer (démo)</button></div>
+  <div class="card"><div class="h1">Changer de plage</div>
+  <div class="chips"><span class="chip">De T3 → T2</span><span class="chip">Jour : Mardi</span></div>
+  <button class="btn" disabled>Soumettre (démo)</button></div>
+</div>
+</div></div></body></html>

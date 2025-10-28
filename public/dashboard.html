@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard KPI • CallPlanner PRO DEMO</title><link rel="stylesheet" href="/style.css"></head>
+<body><div class="ribbon">VERSION DÉMO</div><div class="container">
+    <div class="sidebar">
+      <div class="brand">
+        <div class="logo">CP</div>
+        <div>
+          <div class="title">CallPlanner PRO</div>
+          <div class="badge-demo">Version démo • URSSAF</div>
+        </div>
+      </div>
+      <div class="nav">
+        <a href="/index.html" class="{'active' if 'dashboard'=='accueil' else ''}">🏠 Accueil</a>
+        <a href="/dashboard.html" class="{'active' if 'dashboard'=='dashboard' else ''}">📊 Dashboard KPI</a>
+        <a href="/calendar.html" class="{'active' if 'dashboard'=='calendar' else ''}">🗓️ Calendrier</a>
+        <a href="/manager.html" class="{'active' if 'dashboard'=='manager' else ''}">🧑‍💼 Manager</a>
+        <a href="/employee.html" class="{'active' if 'dashboard'=='employee' else ''}">🙋‍♂️ Espace collaborateur</a>
+      </div>
+    </div>
+    <div class="main">
+<div class="grid kpi">
+  <div class="kpi"><div class="label">Conformité planning</div><div class="val">94%</div></div>
+  <div class="kpi"><div class="label">Taux d’absences</div><div class="val" style="color:#f59e0b">5%</div></div>
+  <div class="kpi"><div class="label">Demandes traitées</div><div class="val">42</div></div>
+  <div class="kpi"><div class="label">Temps moyen de résolution</div><div class="val">3.2 j</div></div>
+</div>
+<div class="card"><div class="h1">Alertes récentes</div>
+<table class="table"><thead><tr><th>Type</th><th>Détail</th><th>Unité</th><th>Statut</th></tr></thead>
+<tbody>
+<tr><td>Sous-couverture TEL</td><td>U2 T3 manque 2</td><td>U2</td><td style="color:#fca5a5">Ouverte</td></tr>
+<tr><td>Changement plage</td><td>Agent #14 → T2</td><td>U5</td><td style="color:#93c5fd">En attente</td></tr>
+<tr><td>Événement</td><td>Formation équipe U1</td><td>U1</td><td style="color:#86efac">Validé</td></tr>
+</tbody></table></div>
+</div></div></body></html>
